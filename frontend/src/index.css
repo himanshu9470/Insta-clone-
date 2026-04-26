@@ -1,0 +1,211 @@
+/* ============================================
+   Instagram Clone — Design System
+   Dark Theme with Instagram Gradient Accents
+   ============================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap');
+
+/* CSS Custom Properties (Design Tokens) */
+:root {
+  /* Background Colors */
+  --bg-primary: #0a0a0a;
+  --bg-secondary: #141414;
+  --bg-elevated: #1e1e1e;
+  --bg-input: #1a1a1a;
+  --bg-hover: rgba(255, 255, 255, 0.05);
+
+  /* Text Colors */
+  --text-primary: #f5f5f5;
+  --text-secondary: #a8a8a8;
+  --text-tertiary: #6b6b6b;
+
+  /* Border */
+  --border-color: rgba(255, 255, 255, 0.1);
+
+  /* Accent Colors (Instagram Gradient) */
+  --accent-primary: #833ab4;
+  --accent-secondary: #fd1d1d;
+  --accent-tertiary: #fcb045;
+
+  /* Gradients */
+  --gradient-brand: linear-gradient(135deg, #833ab4 0%, #fd1d1d 50%, #fcb045 100%);
+  --gradient-brand-hover: linear-gradient(135deg, #9b4dca 0%, #ff3333 50%, #ffc55c 100%);
+
+  /* Status Colors */
+  --success: #58d68d;
+  --error: #ed4956;
+  --warning: #fcb045;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 12px 40px rgba(0, 0, 0, 0.4);
+
+  /* Transitions */
+  --transition-fast: 0.15s ease;
+  --transition-normal: 0.25s ease;
+}
+
+/* Reset & Base */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  line-height: 1.5;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Selection */
+::selection {
+  background: rgba(131, 58, 180, 0.3);
+  color: var(--text-primary);
+}
+
+/* --- Mobile Responsive Improvements --- */
+@media (max-width: 768px) {
+  .feed-container {
+    padding: 0;
+  }
+  
+  .post-card {
+    border-radius: 0;
+    margin-bottom: 1rem;
+    border-left: none;
+    border-right: none;
+  }
+  
+  .profile-container {
+    padding: 1rem;
+  }
+  
+  .profile-header {
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    text-align: center;
+  }
+
+  .profile-info {
+    align-items: center;
+  }
+
+  .profile-top-row {
+    flex-direction: column;
+  }
+  
+  .posts-grid {
+    gap: 0.5rem;
+  }
+  
+  .search-container {
+    padding: 1rem;
+  }
+  
+  .search-form {
+    flex-direction: column;
+  }
+}
+
+/* Tablet */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .feed-container {
+    max-width: 100%;
+    padding: 1rem 2rem;
+  }
+  
+  .profile-container {
+    padding: 2rem;
+  }
+}
+
+/* --- Main App Layout --- */
+.app-layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+.main-content {
+  flex-grow: 1;
+  margin-left: 244px;
+  display: flex;
+  justify-content: center;
+  padding: 2rem 0;
+  transition: margin-left 0.2s ease;
+}
+
+.feed-layout {
+  display: flex;
+  gap: 3rem;
+  max-width: 1000px;
+  width: 100%;
+  padding: 0 1rem;
+}
+
+.feed-main {
+  max-width: 630px;
+  width: 100%;
+}
+
+@media (max-width: 1200px) {
+  .main-content {
+    margin-left: 80px;
+  }
+  .feed-layout {
+    max-width: 630px;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .main-content {
+    margin-left: 0;
+    margin-bottom: 60px;
+    padding: 1rem 0;
+  }
+}
+

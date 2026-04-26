@@ -1,0 +1,48 @@
+.documentation-container {
+  display: flex;
+  justify-content: center;
+  padding: 4rem 2rem;
+  min-height: 60vh;
+}
+
+.documentation-content {
+  background: #141414;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 3rem;
+  width: 100%;
+  max-width: 800px;
+}
+
+.documentation-content h1 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  color: #f5f5f5;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding-bottom: 1rem;
+}
+
+.documentation-content p {
+  color: #a8a8a8;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+.documentation-content .placeholder-text {
+  font-size: 0.9rem;
+  color: #6b6b6b;
+  font-style: italic;
+  margin-top: 3rem;
+}
+
+.long-form-content h3 {
+  color: #f5f5f5;
+  margin-top: 2rem;
+  margin-bottom: 0.5rem;
+  font-size: 1.2rem;
+}
+
+.long-form-content p {
+  margin-bottom: 1rem;
+}
